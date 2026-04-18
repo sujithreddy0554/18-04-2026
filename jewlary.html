@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Jewlary Branding</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <style>
+      body {
+        margin: 0;
+        font-family: Georgia, serif;
+        color: #050505;
+      }
+
+      /* HEADER */
+      header {
+        display: flex;
+        justify-content: space-between;
+        padding: 20px 50px;
+        background: #6351438e;
+        color: #1b1a1a;
+      }
+
+      header a {
+        color: #1f1d1d;
+        margin-left: 20px;
+        text-decoration: none;
+      }
+      .logo i {
+        color: gold;
+        margin-right: 8px;
+      }
+      /* HERO */
+      .hero {
+        height: 90vh;
+        background: url("https://images.naptol.com/usr/local/csp/staticContent/product_images/horizontal/750x750/Sumangali-Jewellery-Collection-o1.jpg")
+          center/cover;
+        color: rgb(255, 255, 255);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+      }
+
+      .hero h1 {
+        font-size: 70px;
+      }
+
+      .hero button {
+        padding: 10px 25px;
+        background: gold;
+        border: none;
+        cursor: pointer;
+      }
+
+      /* PRODUCTS */
+      .products {
+        padding: 60px;
+        text-align: center;
+      }
+
+      .product-grid {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+      }
+
+      .card {
+        padding: 40px;
+        border: 1px solid #ffffff;
+        width: 200px;
+      }
+
+      /* COLLECTION (IMAGE CARDS) */
+      .collection {
+        padding: 60px;
+        text-align: center;
+        background: #a6a6a6f6;
+      }
+
+      .card-container {
+        display: flex;
+        gap: 30px;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+
+      .card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+      }
+
+      .card h3 {
+        margin: 15px 0 5px;
+      }
+
+      .card p {
+        color: #353333;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      .card button {
+        margin-top: 10px;
+        padding: 8px 20px;
+        border: none;
+        background: gold;
+        cursor: pointer;
+      }
+
+      .card:hover {
+        transform: translateY(-5px);
+        transition: 0.3s;
+      }
+
+      /* ABOUT */
+      .about {
+        padding: 60px;
+        text-align: center;
+      }
+      /* CONTACT */
+      .contact {
+        padding: 60px;
+        text-align: center;
+        background: #8a8975e6;
+      }
+
+      .contact-container {
+        max-width: 500px;
+        margin: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      .contact-container input,
+      .contact-container textarea {
+        padding: 10px;
+        border: 1px solid #ccc;
+        width: 100%;
+      }
+
+      .contact-container textarea {
+        height: 120px;
+      }
+
+      .contact-container button {
+        padding: 10px;
+        background: gold;
+        border: none;
+        cursor: pointer;
+      }
+
+      /* FOOTER */
+      footer {
+        background: #000;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        font-family: Arial, Helvetica, sans-serif;
+        
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header>
+      <div class="logo">
+        <i class="fa-solid fa-gem"></i><b>SUJITH JEWLES</b>
+      </div>
+      <nav>
+        <a href="#"><b>Home</b></a>
+        <a href="#"><b>Collections</b></a>
+        <a href="#"><b>Contact</b></a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <h1>Elegance in Every Detail</h1>
+      <p>Discover timeless jewelry crafted with passion</p>
+      <button>Shop Now</button>
+    </section>
+
+    <!-- SIMPLE PRODUCTS -->
+    <section class="products">
+      <h2><b>Our Collection</b></h2>
+      <div class="product-grid">
+        <div class="card"><b>Ring</b></div>
+        <div class="card"><b>Necklace</b></div>
+        <div class="card"><b>Bracelet</b></div>
+        <div class="card"><b>Bangles</b></div>
+        <div class="card"><b>Anklets</b></div>
+        <div class="card"><b>Nose Ring</b></div>
+        <div class="card"><b>Lakshmi Haram</b></div>
+      </div>
+    </section>
+
+    <!-- IMAGE CARD SECTION -->
+    <section class="collection">
+      <h2>Featured Collection</h2>
+
+      <div class="card-container">
+        <div class="card">
+          <img
+            src="https://tse3.mm.bing.net/th/id/OIP.6818ePXOSbZ59B_ok_RR_gAAAA?pid=ImgDet&w=181&h=181&c=7&dpr=1.5&o=7&rm=3"
+          />
+          <h3>Diamond Ring</h3>
+          <p>$250</p>
+          <button>Buy Now</button>
+        </div>
+
+        <div class="card">
+          <img
+            src="https://blog.southindiajewels.com/wp-content/uploads/2019/12/traditional-gold-necklace-designs-16.jpg"
+          />
+          <h3>Gold Necklace</h3>
+          <p>$400</p>
+          <button>Buy Now</button>
+        </div>
+
+        <div class="card">
+          <img
+            src="https://5.imimg.com/data5/SELLER/Default/2022/2/PN/ZL/JQ/146550558/71a6ij-woql-ul1100--1000x1000.jpg"
+          />
+          <h3>Silver Bracelet</h3>
+          <p>$180</p>
+          <button>Buy Now</button>
+        </div>
+
+        <div class="card">
+          <img
+            src="https://tse3.mm.bing.net/th/id/OIP.mC0GPkWqIP2g8fJ-wYb-swHaHa?rs=1&pid=ImgDetMain&o=7&rm=3"
+          />
+          <h3>Bangles</h3>
+          <p>$450</p>
+          <button>Buy Now</button>
+        </div>
+
+        <div class="card">
+          <img
+            src="https://tse1.explicit.bing.net/th/id/OIP.--O5fCMhklpKJOLPJp_w6gHaHa?rs=1&pid=ImgDetMain&o=7&rm=3"
+          />
+          <h3>Anklets</h3>
+          <p>$800</p>
+          <button>Buy Now</button>
+        </div>
+
+        <div class="card">
+        <img
+            src="https://karizmajewels.in/cdn/shop/files/saaaaruuu4323.jpg?v=1701239134&width=720"
+          />
+          <h3>Nose Ring</h3>
+          <p>$400</p>
+          <button>Buy Now</button>
+        </div>
+
+          <div class="card">
+          <img
+            src="https://tse3.mm.bing.net/th/id/OIP.32nMTyq3Vmop_oD5hUgoqgHaJJ?rs=1&pid=ImgDetMain&o=7&rm=3"
+          />
+          <h3>Lakshmi Haram 1</h3>
+          <p>$1000</p>
+          <button>Buy Now</button>
+        </div>
+
+         <div class="card">
+          <img
+            src="https://tse2.mm.bing.net/th/id/OIP.c1EieC96huWp6qCEaxmN-wHaJL?w=696&h=862&rs=1&pid=ImgDetMain&o=7&rm=3"
+          />
+          <h3>Lakshmi Haram 2</h3>
+          <p>$1000</p>
+          <button>Buy Now</button>
+        </div>
+
+        <div class="card">
+          <img
+            src="https://shop.southindiajewels.com/wp-content/uploads/2023/05/Ethnic-Lakshmi-Haram.jpg"
+          />
+          <h3>Lakshmi Haram 3</h3>
+          <p>$1000</p>
+          <button>Buy Now</button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about">
+      <h2>Our Story</h2>
+      <p>We create <b>luxury jewelry </b>with modern elegance and timeless beauty.</p>
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="contact">
+      <h2>Contact Us</h2>
+      <p>Have You need any Iteams please Reach out to us! BY sending <b>email</b></p>
+
+      <div class="contact-container">
+        <input type="text" placeholder="Your Name" />
+        <input type="email" placeholder="Your Email" />
+        <input type="iteam" placeholder="Iteams"/>
+        <textarea placeholder="Your Message"></textarea>
+        <button>Send Message</button>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>© 2026 SUJITH JEWLES</p>
+    </footer>
+</body>
+</html>
